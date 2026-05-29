@@ -1,5 +1,7 @@
 CISD43 Final Project: California Housing Price Prediction
+
 Using Data Analysis and Linear Regression Model
+
 By Ranny Khano, Spring 2026
 
 This project was completed for the CISD43 Big Data and Modeling Analysis course. The objective of this project was to analyze California housing data and identify the major factors that influence median home values. The dataset used for this project was obtained from the California Housing Dataset on Kaggle and contains demographic, geographic, and housing related information collected from California census blocks.
